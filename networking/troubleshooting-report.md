@@ -104,3 +104,15 @@ PING 192.168.29.1 (192.168.29.1) 56(84) bytes of data.
 The domain is resolved by /etc/hosts. The OUTPUT policy shows whether outgoing traffic is blocked.
 
 Note: the screenshots were taken later on a different network, where the laptop IP was 172.16.10.21.
+
+## Gateway recheck
+The ping to 192.168.29.1 above was run after the laptop had changed networks, so it does not test the current gateway.
+```
+default via 172.16.10.1 dev wlp0s20f3 proto dhcp metric 600 
+PING 172.16.10.1 (172.16.10.1) 56(84) bytes of data.
+
+--- 172.16.10.1 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2026ms
+
+172.16.10.1 dev wlp0s20f3 lladdr 18:fd:74:b3:1f:73 REACHABLE
+```
