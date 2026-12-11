@@ -54,7 +54,7 @@ curl -k https://app.company.local/api/hello  # API reply
 
 ## Limitations
 - The test backends are started manually and do not restart after reboot (NGINX does).
-- UFW was left inactive on this shared development laptop; backends are protected by binding to 127.0.0.1.
+- UFW was not enabled during this lab; backends are protected by binding to 127.0.0.1.
 
 ## Evidence
 See the [screenshots](screenshots/) folder.
