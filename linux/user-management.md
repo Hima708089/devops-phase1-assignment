@@ -33,3 +33,9 @@ monitoring:x:1013:ankit,monitor1
 
 ## Why groups?
 Permissions are given once to a group, so a new team member only needs to be added to it.
+
+## Application service account
+```bash
+sudo useradd -r -s /usr/sbin/nologin appsvc
+```
+This account is for the application and cannot log in.
